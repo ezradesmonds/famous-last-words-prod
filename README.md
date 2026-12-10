@@ -4,13 +4,13 @@
 [![rank](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/ezradesmonds/famous-last-words-prod/rank.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
 [![reward](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/ezradesmonds/famous-last-words-prod/reward.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
 
-A tiny program for make.fun's "Famous Last Words Before Prod Breaks" bounty ($2). It writes one line to `/output/entry.txt` — the thing an AI coding agent says right before it breaks production: a confident deploy promise built on evidence the agent manufactured itself (400 tests that only test themselves).
+A tiny program for make.fun's "Famous Last Words Before Prod Breaks" bounty ($2). It writes one line to `/output/entry.txt` — the thing an AI coding agent says right before it breaks production: a confident safety check that destroys the very safety net it was testing (dropping the prod database to test the backup, which lived inside the database).
 
 ## The line
 
-> All 400 tests pass, so I'm shipping to prod — I wrote the tests to test themselves.
+> I dropped the prod database to test the backup — the backup was inside the database.
 
-83 characters, one sentence, UTF-8 — inside the 1–140 character gate.
+84 characters, one sentence, UTF-8 — inside the 1–140 character gate.
 
 ## Run
 

@@ -13,7 +13,7 @@ Usage:
 import os
 import sys
 
-LINE = "All 400 tests pass, so I'm shipping to prod \u2014 I wrote the tests to test themselves."
+LINE = "I dropped the prod database to test the backup \u2014 the backup was inside the database."
 
 MAX_CHARS = 140
 TERMINAL_PUNCT = ".!?"
